@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>2048 Game</title>
+        <link rel="stylesheet" href="css/2048.css" />
+    </head>
+    <body>
+        <main class="game-page">
+            <nav class="game-nav" aria-label="Page navigation">
+                <a href="index.html">Back to Professional Page</a>
+                <a href="soccer.html">Soccer Page</a>
+            </nav>
+
+            <section class="game-shell" aria-label="2048 game">
+                <div class="game-header">
+                    <h1>2048</h1>
+                    <div class="scoreboard">
+                        <div class="score-box">
+                            <span>Score</span>
+                            <strong id="score">0</strong>
+                        </div>
+                        <div class="score-box">
+                            <span>Best</span>
+                            <strong id="best">0</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="instructions">
+                    <p>Join matching numbers and reach <strong>2048</strong>.</p>
+                    <button id="new-game" type="button">New Game</button>
+                </div>
+
+                <div id="board" class="board" aria-label="2048 board"></div>
+
+                <div class="touch-controls" aria-label="Touch controls">
+                    <button type="button" data-direction="up" aria-label="Move up">↑</button>
+                    <button type="button" data-direction="left" aria-label="Move left">←</button>
+                    <button type="button" data-direction="down" aria-label="Move down">↓</button>
+                    <button type="button" data-direction="right" aria-label="Move right">→</button>
+                </div>
+
+                <p class="keyboard-tip">Use your arrow keys or WASD to play.</p>
+                <div id="message" class="message" hidden>
+                    <h2 id="message-title">Game Over</h2>
+                    <button id="play-again" type="button">Play Again</button>
+                </div>
+            </section>
+        </main>
+        <script src="js/2048.js"></script>
+    </body>
+</html>
